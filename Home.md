@@ -21,7 +21,7 @@ Rent matematisk skjer følgende:
 
 Vanlig RNN:
 
-        h<sub>t</sub> = f(x, h<sub>t-1</sub>)
+    h<sub>t</sub> = f(x, h<sub>t-1</sub>)
 
 fafaf
 
