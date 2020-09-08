@@ -1,7 +1,7 @@
-Det er flere utfordringer og svakheter med BERT. Ser man først på utfordringer:
 
+# Stor modellstørrelse:
 
-1. Stor modellstørrelse -> flere hundretusen parametre. Lang treningstid, lang fine-tuning tid, men kanskje verst av alt; lang inferens-tid, dvs. tiden det tar å predikere en tekst på en ferdigtrent modell (fort 3 sek/tekst i verste fall). Det er flere måter å løse dette på:
+### Flere hundretusen parametre. Lang treningstid, lang fine-tuning tid, men kanskje verst av alt; lang inferens-tid, dvs. tiden det tar å predikere en tekst på en ferdigtrent modell (fort 3 sek/tekst i verste fall). Det er flere måter å løse dette på:
 
 * Mindre modell -> Mindre modell, dvs. mindre input size eller færre lag medfører færre parametre, færre utregninger og raskere inferens
 * Multiprosessering -> Inferens kan fint gjøres gjennom multiprosessering, reduserer inferenstid lineært.
@@ -10,7 +10,7 @@ Det er flere utfordringer og svakheter med BERT. Ser man først på utfordringer
 * En ferdigtrent modell kan også naturligvis skaleres opp på flere servere, øker inferenstid lineært
 
 
-Svakheter:
+# Svakheter:
 
 1. Lik inputstørrelse -> alle tekster som skal inn må enten paddes (øke til MAX_LEN), eller choppes (senke til MAX_LEN), da modellen forventer alle tekster på like langt format. Dog er snittet av STO-tekstene på rundt 100 ord, så med tokenisering bør en modell med MAX_LEN 256 fungere veldig bra.
 2. Lang treningstid -> Som sagt, svært mange lag i modellen. 
