@@ -17,6 +17,12 @@ _"Nav er et offentlig selskap i Norge med flere arbeidsområder. Dette inkludere
 Hvordan skal en språkmodell skjønne hva som er konteksten i setningene over? Hva er det "Selskapet" i tredje setning peker tilbake på?
 Det er mange ord i setningene, men hvor enkelte ord har større betydning enn andre. Viktigheten av å kunne peke tilbake på kontekst i teksten øker jo lengre og mer komplisert tekstene blir. Det er her konseptet med attention kommer inn, hvor man ved å innføre et ekstra "lag med utregninger" kan lære modellen til å luke ut mindre relevante ord (gitt en kontekst). 
 
+Rent matematisk skjer følgende:
+
+Vanlig RNN:
+* h_t = f(x, h_t-1)
+
+
 ## Encoders:
 
 ## Decoders:
