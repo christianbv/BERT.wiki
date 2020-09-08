@@ -22,6 +22,9 @@ Rent matematisk skjer følgende:
 Vanlig RNN:
     h<sub>t</sub> = f(x, h<sub>t-1</sub>)
 
+RNN med attention: 
+   h<sub>t</sub> = f(attention(x, h<sub>t-1</sub>), h<sub>t-1</sub>)
+
 fafaf
 
 
