@@ -20,8 +20,8 @@ Det er mange ord i setningene, men hvor enkelte ord har større betydning enn an
 Rent matematisk skjer følgende:
 
 Vanlig RNN:
-* h_t = f(x, h_t-1)
-    h<sub>t;</sub>(x) = &theta;<sub>o</sub> x + &theta;<sub>1</sub>x
+h<sub>t</sub> = f(x, h<sub>t-1</sub>)
+
 
 
 
