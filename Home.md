@@ -20,7 +20,10 @@ Det er mange ord i setningene, men hvor enkelte ord har større betydning enn an
 Rent matematisk skjer følgende:
 
 Vanlig RNN:
-h<sub>t</sub> = f(x, h<sub>t-1</sub>)
+
+        h<sub>t</sub> = f(x, h<sub>t-1</sub>)
+
+fafaf
 
 
 
