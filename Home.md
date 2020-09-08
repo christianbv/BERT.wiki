@@ -21,7 +21,7 @@ Rent matematisk skjer følgende:
 
 Vanlig RNN:
 * h_t = f(x, h_t-1)
-    h<sub>&theta;</sub>(x) = &theta;<sub>o</sub> x + &theta;<sub>1</sub>x
+    h<sub>t;</sub>(x) = &theta;<sub>o</sub> x + &theta;<sub>1</sub>x
 
 
 
